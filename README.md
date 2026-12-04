@@ -21,6 +21,7 @@ Sistem lost & found kampus berbasis PHP Native (MVC) + MySQL.
 |---|---|---|
 | Admin | admin | admin123 |
 | Mahasiswa (contoh) | 2023510001 | mahasiswa123 |
+| Satpam | satpam | satpam123 |
 
 Mahasiswa lain bisa daftar sendiri lewat halaman **Daftar Akun**.
 
