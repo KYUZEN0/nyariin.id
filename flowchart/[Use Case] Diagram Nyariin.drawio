@@ -1,0 +1,87 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="usecase-nyariin" name="Page-1">
+    <mxGraphModel dx="1422" dy="790" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1700" pageHeight="1000" math="0" shadow="0" adaptiveColors="auto" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;fontSize=22;fontStyle=1;align=left;verticalAlign=middle;fillColor:none;strokeColor:none;" value="Use Case Diagram - Nyariin.id (Lost &amp; Found Barang Kampus)" vertex="1">
+          <mxGeometry height="30" width="1600" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="boundary" parent="1" style="group;html=1;dashed=1;strokeColor=#0099ff;fillColor=none;strokeWidth=2;" vertex="1">
+          <mxGeometry x="40" y="50" width="1620" height="900" as="geometry" />
+        </mxCell>
+        <!-- Actors -->
+        <mxCell id="actor_mhs" parent="1" style="umlActor;html=1;strokeColor=#000000;fillColor=#ffffff;fontSize=13;" value="Mahasiswa" vertex="1">
+          <mxGeometry x="40" y="140" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="actor_admin" parent="1" style="umlActor;html=1;strokeColor=#000000;fillColor=#ffffff;fontSize=13;" value="Admin / Satpam" vertex="1">
+          <mxGeometry x="40" y="220" width="90" height="40" as="geometry" />
+        </mxCell>
+        <!-- System boundary -->
+        <mxCell id="system" parent="1" style="group;html=1;dashed=1;strokeColor=#0099ff;fillColor=none;strokeWidth=1;" value="Sistem Nyariin.id" vertex="1">
+          <mxGeometry x="150" y="120" width="1400" height="780" as="geometry" />
+        </mxCell>
+        <!-- Mahasiswa use cases -->
+        <mxCell id="uc_login" parent="1" style="ellipse;html=1;whiteSpace=wrap;rounded=1;fillColor=#e1f5fe;strokeColor=#0277bd;fontSize=12;strokeWidth=2;" value="Login / Logout" vertex="1">
+          <mxGeometry x="200" y="140" width="140" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_register" parent="1" style="ellipse;html=1;whiteSpace=wrap;rounded=1;fillColor=#e1f5fe;strokeColor=#0277bd;fontSize=12;strokeWidth=2;" value="Daftar Akun" vertex="1">
+          <mxGeometry x="200" y="210" width="140" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_lapork" parent="1" style="ellipse;html=1;whiteSpace=wrap;rounded=1;fillColor=#e1f5fe;strokeColor=#0277bd;fontSize=12;strokeWidth=2;" value="Lapor Kehilangan" vertex="1">
+          <mxGeometry x="200" y="280" width="170" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_laport" parent="1" style="ellipse;html=1;whiteSpace=wrap;rounded=1;fillColor=#e1f5fe;strokeColor=#0277bd;fontSize=12;strokeWidth=2;" value="Lapor Temuan" vertex="1">
+          <mxGeometry x="200" y="350" width="160" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_cari" parent="1" style="ellipse;html=1;whiteSpace=wrap;rounded=1;fillColor=#e1f5fe;strokeColor=#0277bd;fontSize=12;strokeWidth=2;" value="Cari Barang Temuan" vertex="1">
+          <mxGeometry x="200" y="420" width="180" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_klaim" parent="1" style="ellipse;html=1;whiteSpace=wrap;rounded=1;fillColor=#e1f5fe;strokeColor=#0277bd;fontSize=12;strokeWidth=2;" value="Ajukan Klaim" vertex="1">
+          <mxGeometry x="200" y="490" width="150" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_status" parent="1" style="ellipse;html=1;whiteSpace=wrap;rounded=1;fillColor=#e1f5fe;strokeColor=#0277bd;fontSize=12;strokeWidth=2;" value="Lihat Status Klaim" vertex="1">
+          <mxGeometry x="200" y="560" width="170" height="45" as="geometry" />
+        </mxCell>
+        <!-- Admin use cases -->
+        <mxCell id="uc_catat" parent="1" style="ellipse;html=1;whiteSpace=wrap;rounded=1;fillColor=#fff3e0;strokeColor=#ef6c00;fontSize=12;strokeWidth=2;" value="Catat Temuan (Admin)" vertex="1">
+          <mxGeometry x="450" y="140" width="180" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_kelolalk" parent="1" style="ellipse;html=1;whiteSpace=wrap;rounded=1;fillColor=#fff3e0;strokeColor=#ef6c00;fontSize=12;strokeWidth=2;" value="Kelola Laporan Kehilangan" vertex="1">
+          <mxGeometry x="450" y="210" width="220" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_kelollt" parent="1" style="ellipse;html=1;whiteSpace=wrap;rounded=1;fillColor=#fff3e0;strokeColor=#ef6c00;fontSize=12;strokeWidth=2;" value="Kelola Laporan Temuan" vertex="1">
+          <mxGeometry x="450" y="280" width="200" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_verif" parent="1" style="ellipse;html=1;whiteSpace=wrap;rounded=1;fillColor=#fff3e0;strokeColor=#ef6c00;fontSize=12;strokeWidth=2;" value="Verifikasi Klaim" vertex="1">
+          <mxGeometry x="450" y="350" width="160" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_dash" parent="1" style="ellipse;html=1;whiteSpace=wrap;rounded=1;fillColor=#fff3e0;strokeColor=#ef6c00;fontSize=12;strokeWidth=2;" value="Lihat Dashboard" vertex="1">
+          <mxGeometry x="450" y="420" width="150" height="45" as="geometry" />
+        </mxCell>
+        <!-- Connections actor -> use case (blue dashed) -->
+        <mxCell id="c1" parent="1" style="endArrow=classic;html=1;strokeColor=#0099ff;strokeWidth=2;dashed=1;" source="actor_mhs" target="uc_login" edge="1" />
+        <mxCell id="c2" parent="1" style="endArrow=classic;html=1;strokeColor=#0099ff;strokeWidth=2;dashed=1;" source="actor_mhs" target="uc_register" edge="1" />
+        <mxCell id="c3" parent="1" style="endArrow=classic;html=1;strokeColor=#0099ff;strokeWidth=2;dashed=1;" source="actor_mhs" target="uc_lapork" edge="1" />
+        <mxCell id="c4" parent="1" style="endArrow=classic;html=1;strokeColor=#0099ff;strokeWidth=2;dashed=1;" source="actor_mhs" target="uc_laport" edge="1" />
+        <mxCell id="c5" parent="1" style="endArrow=classic;html=1;strokeColor=#0099ff;strokeWidth=2;dashed=1;" source="actor_mhs" target="uc_cari" edge="1" />
+        <mxCell id="c6" parent="1" style="endArrow=classic;html=1;strokeColor=#0099ff;strokeWidth=2;dashed=1;" source="actor_mhs" target="uc_klaim" edge="1" />
+        <mxCell id="c7" parent="1" style="endArrow=classic;html=1;strokeColor=#0099ff;strokeWidth=2;dashed=1;" source="actor_mhs" target="uc_status" edge="1" />
+        <mxCell id="c8" parent="1" style="endArrow=classic;html=1;strokeColor=#0099ff;strokeWidth=2;dashed=1;" source="actor_admin" target="uc_login" edge="1" />
+        <mxCell id="c9" parent="1" style="endArrow=classic;html=1;strokeColor=#0099ff;strokeWidth=2;dashed=1;" source="actor_admin" target="uc_catat" edge="1" />
+        <mxCell id="c10" parent="1" style="endArrow=classic;html=1;strokeColor=#0099ff;strokeWidth=2;dashed=1;" source="actor_admin" target="uc_kelolalk" edge="1" />
+        <mxCell id="c11" parent="1" style="endArrow=classic;html=1;strokeColor=#0099ff;strokeWidth=2;dashed=1;" source="actor_admin" target="uc_kelollt" edge="1" />
+        <mxCell id="c12" parent="1" style="endArrow=classic;html=1;strokeColor=#0099ff;strokeWidth=2;dashed=1;" source="actor_admin" target="uc_verif" edge="1" />
+        <mxCell id="c13" parent="1" style="endArrow=classic;html=1;strokeColor=#0099ff;strokeWidth=2;dashed=1;" source="actor_admin" target="uc_dash" edge="1" />
+        <!-- Include relationships -->
+        <mxCell id="inc1" parent="1" style="endArrow=open;dashed=1;html=1;strokeColor=#0099ff;strokeWidth=1;fontSize=10;fontColor=#0099ff;" source="uc_lapork" target="uc_login" edge="1" value="&lt;&lt;include&gt;&gt;" />
+        <mxCell id="inc2" parent="1" style="endArrow=open;dashed=1;html=1;strokeColor=#0099ff;strokeWidth=1;fontSize=10;fontColor=#0099ff;" source="uc_laport" target="uc_login" edge="1" value="&lt;&lt;include&gt;&gt;" />
+        <mxCell id="inc3" parent="1" style="endArrow=open;dashed=1;html=1;strokeColor=#0099ff;strokeWidth=1;fontSize=10;fontColor=#0099ff;" source="uc_cari" target="uc_login" edge="1" value="&lt;&lt;include&gt;&gt;" />
+        <mxCell id="inc4" parent="1" style="endArrow=open;dashed=1;html=1;strokeColor=#0099ff;strokeWidth=1;fontSize=10;fontColor=#0099ff;" source="uc_klaim" target="uc_login" edge="1" value="&lt;&lt;include&gt;&gt;" />
+        <mxCell id="inc5" parent="1" style="endArrow=open;dashed=1;html=1;strokeColor=#0099ff;strokeWidth=1;fontSize=10;fontColor=#0099ff;" source="uc_status" target="uc_login" edge="1" value="&lt;&lt;include&gt;&gt;" />
+        <mxCell id="inc6" parent="1" style="endArrow=open;dashed=1;html=1;strokeColor=#0099ff;strokeWidth=1;fontSize=10;fontColor=#0099ff;" source="uc_catat" target="uc_login" edge="1" value="&lt;&lt;include&gt;&gt;" />
+        <mxCell id="inc7" parent="1" style="endArrow=open;dashed=1;html=1;strokeColor=#0099ff;strokeWidth=1;fontSize=10;fontColor=#0099ff;" source="uc_verif" target="uc_login" edge="1" value="&lt;&lt;include&gt;&gt;" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
